@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+    <!-- Constructor Injection -->
+<!-- Constructor Injection -->
+<bean id="studentConstructor" class="com.example.student.Student">
+    <constructor-arg value="101"/>
+    <constructor-arg value="Lewis Hamilton"/> <!-- Updated -->
+    <constructor-arg value="Mathematics"/>
+    <constructor-arg value="2026"/>
+</bean>
+
+<!-- Setter Injection -->
+<bean id="studentSetter" class="com.example.student.Student">
+    <property name="course" value="Physics"/>
+    <property name="year" value="2026"/>
+    <constructor-arg value="102"/>
+    <constructor-arg value="Charles Leclerc"/> <!-- Updated -->
+</bean>
